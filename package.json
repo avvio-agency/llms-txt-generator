@@ -1,0 +1,22 @@
+{
+  "name": "llms-txt-generator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free llms.txt generator — make your website readable to AI assistants like ChatGPT, Claude, and Perplexity.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "^16.2.9",
+    "react": "19.0.0",
+    "react-dom": "19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5"
+  }
+}
